@@ -1,7 +1,7 @@
 <div align="center">
   <!-- Animated Terminal-Style Header -->
   <a href="https://diyadeepu.github.io/Personal-Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=580&lines=diya@github:~%24+whoami;CS+%26+Business+%40+Oregon+State+University;Building+Software+at+the+Intersection+of+AI+%26+Product" alt="Typing SVG" />
+   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=580&lines=diya@github:~%24+whoami;CS+%26+Business+%40+Oregon+State+University;Building+AI+%26+Product-Driven+Software" alt="Typing SVG" />
   </a>
 
   <br />
