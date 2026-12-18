@@ -25,7 +25,7 @@
 - 🎓 Pursuing an Honors B.S. in **Computer Science** with a Minor in **Business** at **Oregon State University**
 - 🔬 Undergraduate Research Assistant in the **URSA Engage Program** (MIME), analyzing Oregon commercial freight datasets and optimization models in Python
 - 🚀 Event Coordinator & Executive Board Member for the **OSU Product Management Club**
-- 🛠️ Recently built an **Autonomous Search-and-Rescue Drone Simulation** (Python, PyBullet, OpenStreetMap) and **Electable**, a civic-engagement web app powered by FEC data and the Gemini API
+- 🛠️ Recently built an [**Autonomous Search-and-Rescue Drone Simulation**](https://github.com/CS361-2026-Fall-Term/SM2DH2C/tree/PBI-13) (Python, PyBullet, OpenStreetMap) and **Electable**, a civic-engagement web app powered by FEC data and the Gemini API
 - 🎯 Exploring **Software Engineering** and **AI Product Management** opportunities
 
 ---
