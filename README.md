@@ -10,7 +10,7 @@
   <a href="https://diyadeepu.github.io/Personal-Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="[https://linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/diyadeepu/)">
+  <a href="https://www.linkedin.com/in/diyadeepu/">
     <img src="https://img.shields.io/badge/LinkedIn-2E3D58?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:maildiyadeepu@gmail.com">
