@@ -41,6 +41,6 @@
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diyadeepu&show_icons=true&hide_border=true&title_color=10B981&icon_color=10B981&text_color=7C848E&bg_color=00000000" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diyadeepu&show_icons=true&hide_border=true&title_color=10B981&icon_color=10B981&text_color=7C848E&bg_color=00000000&hide_rank=true" alt="GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diyadeepu&layout=compact&hide_border=true&title_color=10B981&text_color=7C848E&bg_color=00000000" alt="Top Languages" />
 </div>
